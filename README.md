@@ -1,0 +1,2 @@
+# nuxtplay
+nuxt playground
